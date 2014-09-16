@@ -7,4 +7,4 @@ Please share below apps and packages you've developed with tap:i18n.
 
 ## Packages
 
-* [meteor-status](https://github.com/francocatena/meteor-status)
+* [meteor-status](https://github.com/francocatena/meteor-status) by [francocatena](https://github.com/francocatena)
