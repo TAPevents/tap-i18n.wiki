@@ -1,0 +1,10 @@
+# Internationalized with tap:i18n
+
+Please share below apps and packages you've developed with tap:i18n. 
+
+## Apps
+
+
+## Packages
+
+* [meteor-status](https://github.com/francocatena/meteor-status)
