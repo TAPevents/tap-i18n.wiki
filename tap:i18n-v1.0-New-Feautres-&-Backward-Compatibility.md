@@ -5,8 +5,8 @@ The build plugin of tap:i18n had been rewritten from scratch in v1.0 to support 
 ## New Features
 
 * Server side internationalization is now supported.
-* The template translation helper name (_) and the package translation function
-name (__) are now customizable.
+* The template translation helper name (\_) and the package translation function
+name (\_\_) are now customizable.
 * Transparent bundling, no need for special procedures for deploying project
 that uses tap-i18n.
 * Language files and project-tap.i18n can now be located anywhere in the project tree.
