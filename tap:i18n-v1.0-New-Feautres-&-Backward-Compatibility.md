@@ -1,6 +1,6 @@
 # tap:i18n v1.0 New Feautres & Backward Compatibility
 
-The build plugin of tap:i18n had been rewritten from scratch in v1.0 to support Meteor v0.9 and to introduce new features that were limited due to the previoud build plugin architecture.
+The build plugin of tap:i18n had been rewritten from scratch in v1.0 to support Meteor v0.9 and to introduce new features that were limited due to the previous build plugin architecture.
 
 ## New Features
 
