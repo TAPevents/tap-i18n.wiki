@@ -1,0 +1,1 @@
+Moved to: [https://github.com/TAPevents/tap-i18n/wiki/tap:i18n-v1.0-New-Features-&-Backward-Compatibility](https://github.com/TAPevents/tap-i18n/wiki/tap:i18n-v1.0-New-Features-&-Backward-Compatibility)
