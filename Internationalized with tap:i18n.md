@@ -5,6 +5,7 @@ Please share below apps and packages you've developed with tap:i18n.
 ## Apps
 
 * [gotLogin store and share passwords](https://gotlog.in/)
+* [Telescope](https://github.com/TelescopeJS/Telescope)
 
 ## Packages
 
