@@ -10,3 +10,5 @@ Please share below apps and packages you've developed with tap:i18n.
 ## Packages
 
 * [meteor-status](https://github.com/francocatena/meteor-status) by [francocatena](https://github.com/francocatena)
+* [md-blog](https://github.com/xolvio/md-blog), a WYSIWYG markdown powered blog 
+http://md-blog.meteor.com
